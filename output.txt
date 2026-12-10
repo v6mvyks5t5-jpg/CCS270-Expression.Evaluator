@@ -1,0 +1,11 @@
+Stack: 1 Array / 2 Linked
+Notation: 1 Infix / 2 Postfix / 3 Prefix
+Enter expression:
+Postfix: 3 4 2 * +
+Prefix: + 3 * 4 2
+Push number 3.0
+Push number 4.0
+Push number 2.0
+Op '*': 4.0 * 2.0 = 8.0 (pushed)
+Op '+': 3.0 + 8.0 = 11.0 (pushed)
+Result = 11.0

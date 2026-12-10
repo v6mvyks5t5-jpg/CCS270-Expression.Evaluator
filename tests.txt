@@ -1,0 +1,24 @@
+Array | 3+4*2 | 11 | 11.0 | PASS
+Array | (3+4)*2 | 14 | 14.0 | PASS
+Array | 8-3-2 | 3 | 3.0 | PASS
+Array | 2.5+1.5 | 4 | 4.0 | PASS
+Array | 3 4 2 * + | 11 | 11.0 | PASS
+Array | + 3 * 4 2 | 11 | 11.0 | PASS
+Array | 7 | 7 | 7.0 | PASS
+Array | (2+3 | error | error | PASS
+Array | 2 + | error | error | PASS
+Array | 4/0 | error | error | PASS
+Array | 2++3 | error | error | PASS
+Array | x+2 | error | error | PASS
+Linked | 3+4*2 | 11 | 11.0 | PASS
+Linked | (3+4)*2 | 14 | 14.0 | PASS
+Linked | 8-3-2 | 3 | 3.0 | PASS
+Linked | 2.5+1.5 | 4 | 4.0 | PASS
+Linked | 3 4 2 * + | 11 | 11.0 | PASS
+Linked | + 3 * 4 2 | 11 | 11.0 | PASS
+Linked | 7 | 7 | 7.0 | PASS
+Linked | (2+3 | error | error | PASS
+Linked | 2 + | error | error | PASS
+Linked | 4/0 | error | error | PASS
+Linked | 2++3 | error | error | PASS
+Linked | x+2 | error | error | PASS
